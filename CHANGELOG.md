@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.1.2](https://github.com/yteraoka/creel/compare/v0.1.1...v0.1.2) - 2026-12-17
+
+- Enable GitHub Actions workflow lockfile by @yteraoka in https://github.com/yteraoka/creel/pull/36
+
 ## [v0.1.1](https://github.com/yteraoka/creel/compare/v0.1.0...v0.1.1) - 2026-12-16
 
 - Update Songmu/tagpr action to v1.20.4 by @renovate[bot] in https://github.com/yteraoka/creel/pull/18
